@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1010144486506",
+    "project_id": "blockbid-818df",
+    "storage_bucket": "blockbid-818df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1010144486506:android:83aff822051e3dcd2cd613",
+        "android_client_info": {
+          "package_name": "com.blockchain"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBosevckDWijvuVMxMJoqmAjJGOQvR-miY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
