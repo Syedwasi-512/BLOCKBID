@@ -11,6 +11,10 @@
 
 **BlockBid** is an enterprise-grade decentralized auction platform designed to solve the transparency issues inherent in traditional e-auction systems. By leveraging the **Ethereum Blockchain**, BlockBid ensures that every bid is immutable, every winner selection is automated, and every transaction is trustless.
 
+## 🎥 Demo Video
+
+[![Watch Demo](demo.png)](https://drive.google.com/file/d/1K0QLu5T1fshdIqX9a9zD-bLnyJhzMyhX/view?usp=sharing)
+
 ---
 
 ## 🏗️ System Architecture & Workflow
@@ -58,17 +62,11 @@ Implemented a secure fund-locking mechanism within the smart contract. Funds are
 | <img src="./assets/bidding.png" width="280" /> | <img src="./assets/wallet.png" width="280" /> |
 | *Real-time on-chain bid updates* | *Secure MetaMask handshake* |
 
-| 👤 User Dashboard | 🛡️ Auction Creation |
+| 👤 Home Page | 🛡️ Auction Creation |
 |:---:|:---:|
 | <img src="./assets/dashboard.png" width="280" /> | <img src="./assets/create.png" width="280" /> |
 | *Personalized bidding history* | *Automated contract deployment* |
 
 ---
-
-## 👨‍💻 Engineering By
-**Syed Wasi**  
-*Full Stack & Web3 Developer*  
-[LinkedIn](https://linkedin.com/in/yourprofile) | [GitHub](https://github.com/yourusername)
-
 ---
 *Developed as a Final Year Capstone to demonstrate mastery in Blockchain integration, Decentralized Finance (DeFi) logic, and Cross-Platform Mobile Engineering.*
